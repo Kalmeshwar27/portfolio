@@ -15,6 +15,14 @@ const coreStack = [
   "Strapi CMS",
 ];
 
+function handleMouseMove(e: React.MouseEvent<HTMLElement>) {
+  const rect = e.currentTarget.getBoundingClientRect();
+  const x = ((e.clientX - rect.left) / rect.width) * 100;
+  const y = ((e.clientY - rect.top) / rect.height) * 100;
+  e.currentTarget.style.setProperty("--hx", `${x}%`);
+  e.currentTarget.style.setProperty("--hy", `${y}%`);
+}
+
 export default function Hero() {
   const [visibleLines, setVisibleLines] = useState(0);
   const [settled, setSettled] = useState(false);
@@ -48,9 +56,11 @@ export default function Hero() {
   return (
     <section
       id="hero"
+      onMouseMove={handleMouseMove}
       className="relative flex min-h-screen flex-col overflow-hidden px-6 pt-24 lg:pl-40 lg:pr-16 lg:pt-0"
     >
       <HeroBackground />
+      <div className="hero-glow" />
       <div className="grain-overlay pointer-events-none absolute inset-0" />
 
       <div className="relative grid flex-1 items-center gap-16 py-24 lg:grid-cols-[1.3fr_1fr] lg:py-0">
@@ -104,10 +114,23 @@ export default function Hero() {
               See what I&apos;ve shipped
             </a>
             
-              <a href="#contact"
+            <a href="#contact"
               className="text-sm font-medium text-paper-muted underline decoration-ink-line decoration-1 underline-offset-4 transition-colors duration-200 hover:text-paper"
             >
               Get in touch
+            </a>
+            
+            <a href={profile.github} target="_blank" rel="noreferrer" className="text-paper-muted hover:text-signal">
+              GitHub
+            </a>
+            <a href={profile.linkedin} target="_blank" rel="noreferrer" className="text-paper-muted hover:text-signal">
+              LinkedIn
+            </a>
+            <a href={profile.leetcode} target="_blank" rel="noreferrer" className="text-paper-muted hover:text-signal">
+              LeetCode
+            </a>
+            <a href="/resume.pdf" target="_blank" rel="noreferrer" className="text-paper-muted hover:text-signal">
+              Resume (PDF)
             </a>
           </div>
         </div>

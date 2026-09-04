@@ -42,19 +42,7 @@ export default function Contact() {
           </button>
         </div>
 
-        <div className="mt-16 flex flex-wrap gap-x-8 gap-y-3 border-t border-ink-line pt-8 text-sm">
-          <a href={profile.github} target="_blank" rel="noreferrer" className="text-paper-muted hover:text-signal">
-            GitHub
-          </a>
-          <a href={profile.linkedin} target="_blank" rel="noreferrer" className="text-paper-muted hover:text-signal">
-            LinkedIn
-          </a>
-          <a href={profile.leetcode} target="_blank" rel="noreferrer" className="text-paper-muted hover:text-signal">
-            LeetCode
-          </a>
-          <a href="/resume.pdf" target="_blank" rel="noreferrer" className="text-paper-muted hover:text-signal">
-            Resume (PDF)
-          </a>
+        <div className="mt-9 flex flex-wrap pt-8 text-sm">
           <span className="text-paper-dim">{profile.phone}</span>
         </div>
       </Reveal>
