@@ -63,7 +63,7 @@ export default function Hero() {
       <div className="hero-glow" />
       <div className="grain-overlay pointer-events-none absolute inset-0" />
 
-      <div className="relative grid flex-1 items-center gap-16 py-24 lg:grid-cols-[1.3fr_1fr] lg:py-0">
+      <div className="relative grid flex-1 items-start gap-16 py-10 lg:items-center lg:py-0 lg:grid-cols-[1.3fr_1fr]">
         {/* Left: main content */}
         <div>
           <div
@@ -107,8 +107,8 @@ export default function Hero() {
               revealed ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"
             }`}
           >
-            <a
-              href="#projects"
+            
+            <a href="#projects"
               className="rounded border border-signal/40 bg-signal/10 px-5 py-3 text-sm font-medium text-signal transition-colors duration-200 hover:bg-signal/20"
             >
               See what I&apos;ve shipped
