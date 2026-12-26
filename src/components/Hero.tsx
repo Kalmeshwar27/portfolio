@@ -5,6 +5,8 @@ import { buildLog, profile } from "@/data/content";
 import HeroBackground from "@/components/HeroBackground";
 
 const coreStack = [
+  "Java",
+  "JavaScript",
   "React.js",
   "Next.js",
   "TypeScript",
