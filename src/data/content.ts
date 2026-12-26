@@ -44,6 +44,17 @@ export type ExperienceEntry = {
 };
 
 export const experience: ExperienceEntry[] = [
+   {
+    company: "Cherry Fullthrottle Techsoft Pvt. Ltd.",
+    role: "Full-Stack Developer Intern",
+    period: "September 2026 – Present",
+    points: [
+      "Developing features for MasterMySports, a sports booking marketplace, with React.js on the front end and Node.js/Express REST APIs backed by MongoDB.",
+      "Developed a data visualization dashboard for the MasterMySports platform.",
+      "Working on third-party integrations, including Razorpay payments, MSG91 OTP and Google Maps.",
+      "Contributing to system development and monitoring.",
+    ],
+  },
   {
     company: "CURRANT by Pink Paper Play",
     role: "Software Developer",
@@ -79,6 +90,17 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+    {
+    name: "MasterMySports",
+    stack: "React.js · Node.js · Express · MongoDB · Azure Storage · Razorpay",
+    description: "A sports marketplace for booking courts and referees and joining tournaments, currently in development.",
+    points: [
+      "Court and referee booking and tournament entry across cricket, football, badminton, swimming and more, with online fee payment and live visibility of tournaments in progress.",
+      "Admin panel for listing events and tournaments and configuring fees and payments.",
+      "List virtualization with react-window, skeleton loading, Google Maps, MSG91 OTP and SMTP email.",
+    ],
+    featured: true,
+  },
   {
     name: "CodeArena",
     stack: "Next.js · TypeScript · Node.js · Express · PostgreSQL · Redis/BullMQ · Docker",
